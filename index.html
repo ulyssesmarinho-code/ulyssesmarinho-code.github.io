@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cultura CS - Stone</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .stone-green {
+            color: #00a96e;
+        }
+        .bg-stone-green {
+            background-color: #00a96e;
+        }
+        .bg-stone-light-green {
+            background-color: #f0fdf4;
+        }
+        .border-stone-green {
+            border-color: #00a96e;
+        }
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        .card {
+            background-color: white;
+            border-radius: 0.75rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            padding: 1.5rem;
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-bold stone-green">STONE</h1>
+            <div class="hidden md:flex space-x-8">
+                <a href="#desvios" class="text-gray-600 hover:text-stone-green">Desvios de Conduta</a>
+                <a href="#investigacao" class="text-gray-600 hover:text-stone-green">Investigação</a>
+                <a href="#roteiros" class="text-gray-600 hover:text-stone-green">Roteiros</a>
+                <a href="#linte" class="text-gray-600 hover:text-stone-green">Guia Linte</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-gray-600 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+             <a href="#desvios" class="block py-2 text-gray-600 hover:text-stone-green">Desvios de Conduta</a>
+             <a href="#investigacao" class="block py-2 text-gray-600 hover:text-stone-green">Investigação</a>
+             <a href="#roteiros" class="block py-2 text-gray-600 hover:text-stone-green">Roteiros</a>
+             <a href="#linte" class="block py-2 text-gray-600 hover:text-stone-green">Guia Linte</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-stone-light-green py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-5xl font-bold text-gray-800 mb-4">Cultura <span class="stone-green">CS</span></h2>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">Um guia completo sobre nossos processos, diretrizes de conduta e as melhores práticas para garantir a integridade e a qualidade em todas as nossas interações.</p>
+        </div>
+    </section>
+
+    <!-- Desvios de Conduta -->
+    <section id="desvios" class="py-20">
+        <div class="container mx-auto px-6">
+            <h3 class="section-title text-gray-800">Quadro de Desvios de Conduta</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="card">
+                    <h4 class="text-xl font-bold mb-2 stone-green">Venda Fora da Área</h4>
+                    <p class="text-gray-600 mb-4"><strong>Conceito:</strong> O agente efetua uma venda fora de sua área pré-atribuída.</p>
+                    <p class="text-gray-600 mb-4"><strong>Evidência:</strong> Áudio, print, mensagem ou testemunhas.</p>
+                    <div class="space-y-2">
+                       <p class="text-sm text-gray-500"><span class="font-semibold text-red-500">Medida 1:</span> Advertência escrita / formal.</p>
+                       <p class="text-sm text-gray-500"><span class="font-semibold text-red-600">Medida 2:</span> Suspensão de 2 dias com desconto.</p>
+                       <p class="text-sm text-gray-500"><span class="font-semibold text-red-700">Medida 3:</span> Desligamento por justa causa.</p>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="card">
+                    <h4 class="text-xl font-bold mb-2 stone-green">Fracionamento de Cadastro</h4>
+                    <p class="text-gray-600 mb-4"><strong>Conceito:</strong> Mesma loja com diversos credenciamentos em diferentes CNPJs/CPFs para fracionar faturamento.</p>
+                    <p class="text-gray-600 mb-4"><strong>Evidência:</strong> Áudio, print, mensagem ou testemunhas.</p>
+                     <div class="space-y-2">
+                       <p class="text-sm text-gray-500"><span class="font-semibold text-red-600">Medida 1:</span> Suspensão de 2 dias com desconto.</p>
+                       <p class="text-sm text-gray-500"><span class="font-semibold text-red-700">Medida 2:</span> Desligamento por justa causa.</p>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="card">
+                    <h4 class="text-xl font-bold mb-2 stone-green">Credenciamento Fora do Target</h4>
+                    <p class="text-gray-600 mb-4"><strong>Conceito:</strong> Credenciar cliente que transaciona valor maior que o limite ou credenciar cadastros que não são dele.</p>
+                    <p class="text-gray-600 mb-4"><strong>Evidência:</strong> Áudio, print, mensagem, testemunhas ou a própria transação.</p>
+                     <div class="space-y-2">
+                       <p class="text-sm text-gray-500"><span class="font-semibold text-red-500">Medida 1:</span> Advertência escrita / formal.</p>
+                       <p class="text-sm text-gray-500"><span class="font-semibold text-red-600">Medida 2:</span> Suspensão de 2 dias com desconto.</p>
+                       <p class="text-sm text-gray-500"><span class="font-semibold text-orange-500">Medida 3:</span> Desligamento sem justa causa.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Passo a Passo de Investigação -->
+    <section id="investigacao" class="py-20 bg-stone-light-green">
+        <div class="container mx-auto px-6">
+            <h3 class="section-title text-gray-800">Passo a Passo de Investigação</h3>
+            <div class="max-w-4xl mx-auto">
+                <div class="mb-12 p-6 bg-white rounded-lg shadow-md">
+                    <h4 class="text-2xl font-bold stone-green mb-4">Princípios Fundamentais</h4>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700">
+                        <li><strong>Pretexto Plausível:</strong> Jamais revelar o propósito investigativo. A interação deve ser disfarçada (ex: pesquisa de satisfação).</li>
+                        <li><strong>Investigador Neutro:</strong> O contato deve partir de um departamento neutro (Qualidade, Sucesso do Cliente).</li>
+                        <li><strong>Preparação Prévia:</strong> Dominar todos os dados internos antes do contato.</li>
+                        <li><strong>Escuta Ativa:</strong> Fazer perguntas abertas e ouvir mais do que falar.</li>
+                    </ul>
+                </div>
+
+                <h4 class="text-3xl font-bold text-center text-gray-800 mb-10">Fases da Investigação</h4>
+                <div class="flex flex-col md:flex-row justify-center items-start gap-8">
+                    <!-- Fase 1 -->
+                    <div class="text-center w-full md:w-1/3">
+                        <div class="bg-stone-green text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4 text-2xl font-bold">1</div>
+                        <h5 class="text-xl font-semibold mb-2">Análise e Preparação</h5>
+                        <p class="text-gray-600">Coleta de dados, definição do objetivo, seleção do pretexto e elaboração do roteiro.</p>
+                    </div>
+                    <!-- Fase 2 -->
+                    <div class="text-center w-full md:w-1/3">
+                         <div class="bg-stone-green text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4 text-2xl font-bold">2</div>
+                        <h5 class="text-xl font-semibold mb-2">Contato com Cliente</h5>
+                        <p class="text-gray-600">Execução da abordagem sutil, condução da conversa e coleta de informações.</p>
+                    </div>
+                    <!-- Fase 3 -->
+                    <div class="text-center w-full md:w-1/3">
+                         <div class="bg-stone-green text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4 text-2xl font-bold">3</div>
+                        <h5 class="text-xl font-semibold mb-2">Documentação</h5>
+                        <p class="text-gray-600">Registro imediato, análise cruzada dos dados e formalização do dossiê.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roteiros de Abordagem -->
+    <section id="roteiros" class="py-20">
+        <div class="container mx-auto px-6">
+            <h3 class="section-title text-gray-800">Roteiros de Abordagem</h3>
+            <div class="max-w-3xl mx-auto space-y-4">
+                <!-- Accordion 1 -->
+                <div class="accordion-item bg-white rounded-lg shadow-md">
+                    <button class="accordion-header w-full flex justify-between items-center p-5 text-left font-semibold text-lg stone-green">
+                        Cenário A: Venda Fora da Área
+                        <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content p-5 pt-0">
+                        <p class="text-gray-600"><strong>Pretexto:</strong> Pesquisa de qualidade sobre o atendimento inicial.</p>
+                        <p class="text-gray-600"><strong>Investigador:</strong> Time de Qualidade.</p>
+                        <p class="text-gray-700 mt-4 bg-gray-100 p-4 rounded-md"><i>"Olá, [Nome do Cliente], tudo bem? Meu nome é [Seu Nome], falo do time de Relacionamento e Qualidade da Stone... Vi que quem te atendeu foi o(a) [Nome do Agente]. Só para confirmar, o atendimento foi para o seu endereço na [Endereço do Cliente], certo?..."</i></p>
+                    </div>
+                </div>
+                 <!-- Accordion 2 -->
+                <div class="accordion-item bg-white rounded-lg shadow-md">
+                    <button class="accordion-header w-full flex justify-between items-center p-5 text-left font-semibold text-lg stone-green">
+                        Cenário B: Troca de Cadastro
+                        <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content p-5 pt-0">
+                        <p class="text-gray-600"><strong>Pretexto:</strong> Motivo de Saída / Unificação Cadastral.</p>
+                        <p class="text-gray-600"><strong>Investigador:</strong> Agente de Churn / Análise Cadastral.</p>
+                         <p class="text-gray-700 mt-4 bg-gray-100 p-4 rounded-md"><i>"Olá, [Nome do Cliente], meu nome é [Seu Nome], da Análise Cadastral. Vi em nosso sistema que existem múltiplos cadastros associados à sua operação... Estamos com uma iniciativa para unificar cadastros, o que pode facilitar sua gestão e até melhorar suas taxas. Isso faria sentido para o seu negócio...?"</i></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guia Linte -->
+    <section id="linte" class="py-20 bg-stone-light-green">
+        <div class="container mx-auto px-6">
+            <h3 class="section-title text-gray-800">Guia Essencial: Criando Demandas no Linte</h3>
+            <div class="bg-white p-8 rounded-lg shadow-lg max-w-5xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <!-- Lado Esquerdo: Acesso -->
+                    <div>
+                        <h4 class="text-2xl font-bold text-gray-800 mb-6">Acesso à Plataforma</h4>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 h-10 w-10 flex items-center justify-center rounded-full bg-stone-green text-white">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"></path></svg>
+                                </div>
+                                <div class="ml-4">
+                                    <h5 class="text-lg font-semibold">Acessar o site</h5>
+                                    <p class="text-gray-600">Visite: <a href="https://stone.linte.com/" target="_blank" class="stone-green hover:underline">stone.linte.com</a></p>
+                                </div>
+                            </div>
+                             <div class="flex items-start">
+                                <div class="flex-shrink-0 h-10 w-10 flex items-center justify-center rounded-full bg-stone-green text-white">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 12a4 4 0 10-8 0 4 4 0 008 0zm0 0v1.5a2.5 2.5 0 005 0V12a9 9 0 10-9 9m4.5-1.206a8.959 8.959 0 01-4.5 1.207"></path></svg>
+                                </div>
+                                <div class="ml-4">
+                                    <h5 class="text-lg font-semibold">Fazer login</h5>
+                                    <p class="text-gray-600">Use seu e-mail corporativo. O acesso é automático se já estiver logado na rede Stone.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Lado Direito: Criação -->
+                    <div class="border-l-2 border-dashed border-gray-300 pl-12">
+                         <h4 class="text-2xl font-bold text-gray-800 mb-6">Criação da Demanda</h4>
+                         <ol class="relative border-l border-stone-green">
+                            <li class="mb-10 ml-6">
+                                <span class="absolute flex items-center justify-center w-6 h-6 bg-green-200 rounded-full -left-3 ring-8 ring-white">1</span>
+                                <h5 class="font-semibold">Clicar em "Criar demanda"</h5>
+                                <p class="text-sm text-gray-600">Botão azul no canto superior esquerdo.</p>
+                            </li>
+                             <li class="mb-10 ml-6">
+                                <span class="absolute flex items-center justify-center w-6 h-6 bg-green-200 rounded-full -left-3 ring-8 ring-white">2</span>
+                                <h5 class="font-semibold">Selecionar a Área Jurídica</h5>
+                                <p class="text-sm text-gray-600">Ex: (Trabalhista) Consulta ao Jurídico.</p>
+                            </li>
+                             <li class="mb-10 ml-6">
+                                <span class="absolute flex items-center justify-center w-6 h-6 bg-green-200 rounded-full -left-3 ring-8 ring-white">3</span>
+                                <h5 class="font-semibold">Preencher o formulário</h5>
+                                <p class="text-sm text-gray-600">Forneça o máximo de detalhes possível.</p>
+                            </li>
+                             <li class="mb-10 ml-6">
+                                <span class="absolute flex items-center justify-center w-6 h-6 bg-green-200 rounded-full -left-3 ring-8 ring-white">4</span>
+                                <h5 class="font-semibold">Anexar as evidências</h5>
+                                <p class="text-sm text-gray-600">Envie prints, áudios, documentos, etc.</p>
+                            </li>
+                             <li class="ml-6">
+                                <span class="absolute flex items-center justify-center w-6 h-6 bg-green-200 rounded-full -left-3 ring-8 ring-white">5</span>
+                                <h5 class="font-semibold">Clicar em "Finalizar"</h5>
+                                <p class="text-sm text-gray-600">Sua demanda foi criada com sucesso!</p>
+                            </li>
+                         </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-2xl font-bold stone-green mb-2">STONE</p>
+            <p>&copy; 2024 Stone Co. Todos os direitos reservados.</p>
+            <p class="text-sm text-gray-400 mt-2">Este é um documento interno para fins de treinamento e consulta.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Accordion functionality
+        const accordionHeaders = document.querySelectorAll('.accordion-header');
+        accordionHeaders.forEach(header => {
+            header.addEventListener('click', () => {
+                const content = header.nextElementSibling;
+                const icon = header.querySelector('svg');
+
+                // Close other accordions
+                document.querySelectorAll('.accordion-content').forEach(item => {
+                    if (item !== content) {
+                        item.style.maxHeight = null;
+                        item.previousElementSibling.querySelector('svg').classList.remove('rotate-180');
+                    }
+                });
+                
+                // Toggle current accordion
+                if (content.style.maxHeight) {
+                    content.style.maxHeight = null;
+                    icon.classList.remove('rotate-180');
+                } else {
+                    content.style.maxHeight = content.scrollHeight + 'px';
+                    icon.classList.add('rotate-180');
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
